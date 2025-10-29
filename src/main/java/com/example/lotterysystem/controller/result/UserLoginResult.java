@@ -1,0 +1,11 @@
+package com.example.lotterysystem.controller.result;
+
+import lombok.Data;
+
+import java.io.Serializable;
+
+@Data
+public class UserLoginResult implements Serializable {
+    private String identity;
+    private String token;
+}
